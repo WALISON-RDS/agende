@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Agende seu serviço | Auto Peças Miura e Serviços</title>
+<meta name="description" content="Página da Auto Peças Miura e Serviços para clientes da oficina pedirem um horário de serviço. O cliente escolhe o serviço, o dia e o horário, informa nome, telefone, placa e veículo, e o pedido abre pronto no WhatsApp da oficina. Visual de painel de oficina, também chamada de agenda online ou formulário de agendamento.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="banner"><p class="brand">Auto Peças Miura e Serviços</p>
+<h1>Agende seu serviço</h1>
+<p class="lead">Escolha o serviço, o dia e o horário. O pedido abre pronto no WhatsApp da oficina para você enviar.</p></header>
+
+<div class="panel"><fieldset><legend>Serviço</legend><div class="chips" id="services"></div></fieldset>
+<fieldset><legend>Dia</legend><div class="scroll"><div class="chips" id="days"></div></div></fieldset>
+<fieldset><legend>Horário</legend><div class="slots" id="slots"></div><p class="empty" id="slotsEmpty">Escolha um dia para ver os horários.</p></fieldset>
+
+<fieldset><legend>Seus dados</legend>
+<div class="grid2">
+<div class="field"><label for="nome">Nome</label><input id="nome" autocomplete="name"></div>
+<div class="field"><label for="tel">Telefone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 90000-0000"></div>
+<div class="field"><label for="placa">Placa</label><input id="placa" maxlength="8" autocapitalize="characters" placeholder="ABC1D23"></div>
+<div class="field"><label for="veiculo">Veículo</label><input id="veiculo" placeholder="Ex.: Gol 2015"></div>
+</div>
+<div class="field"><label for="obs">O que está acontecendo? (opcional)</label><textarea id="obs" placeholder="Ex.: barulho ao frear"></textarea></div>
+</fieldset>
+
+<a class="send" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido pelo WhatsApp</a>
+<p class="msg" id="msg" role="status"></p>
+<p class="note">O horário só fica reservado depois que a oficina confirmar a sua mensagem pelo WhatsApp.</p>
+</div></main>
+<script src="script.js"></script>
+</body>
+</html>
