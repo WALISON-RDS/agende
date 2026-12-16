@@ -1,5 +1,5 @@
 (function(){
-var WHATS="5561998051477";
+var WHATS="556136423003";
 var SERVICOS=["Elétrica","Eletrônica","Molejos e suspensão","Solda","Outro / não sei"];
 var st={s:null,d:null,t:null};
 var I=function(p){return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="'+p+'"/></svg>'};
